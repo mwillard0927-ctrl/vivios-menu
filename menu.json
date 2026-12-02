@@ -1,0 +1,441 @@
+{
+ "sections": [
+  {
+   "title": "Daily Specials",
+   "sub": "Food specials are dine-in only",
+   "items": [
+    {
+     "name": "MON · Half Off Pizzas",
+     "price": "½ off"
+    },
+    {
+     "name": "TUE · $3 Tacos",
+     "price": "$3"
+    },
+    {
+     "name": "WED · $12 Mussels",
+     "price": "$12"
+    },
+    {
+     "name": "THU · $11 Smash Burgers",
+     "price": "$11"
+    },
+    {
+     "name": "FRI · Fish Fry",
+     "price": ""
+    },
+    {
+     "name": "SAT · $1 Wings",
+     "price": "$1"
+    }
+   ]
+  },
+  {
+   "title": "Daily Drink Specials",
+   "items": [
+    {
+     "name": "MON · $10 Pitchers & $6 Martinis",
+     "price": ""
+    },
+    {
+     "name": "TUE · $5 Margaritas & $3 Tequila Shots",
+     "price": ""
+    },
+    {
+     "name": "WED · $5 Mules & $4 Glasses of Wine",
+     "price": ""
+    },
+    {
+     "name": "THU · Thirsty Thursday Buckets",
+     "price": "",
+     "desc": "$15 domestic bottle buckets, $15 seltzer buckets and $4 wells."
+    },
+    {
+     "name": "FRI · $6 Jack & Coke & $5 Tea Shots",
+     "price": "",
+     "desc": "$6 Jack & Coke and $5 you-pick tea shots."
+    },
+    {
+     "name": "SAT · $8 Rumrunners & $3 Mini Beer Shots",
+     "price": "",
+     "desc": "Vivio's famous rumrunners for $8 and $3 mini beer shots."
+    },
+    {
+     "name": "SUN · $1 Off Bloody Marys & $5 Mimosas",
+     "price": ""
+    }
+   ]
+  },
+  {
+   "title": "Chef's Specials",
+   "sub": "From the specials board",
+   "items": [
+    {
+     "name": "Soup of the Day",
+     "price": "Ask",
+     "desc": "French Onion, Gumbolaya or Chili."
+    },
+    {
+     "name": "Vegetable of the Day",
+     "price": "Ask",
+     "desc": "Brussels sprouts."
+    },
+    {
+     "name": "Midwest Poutine",
+     "price": "$10.95",
+     "desc": "Crispy french fries topped with jalapeño cheese curds, Philly steak and gravy."
+    },
+    {
+     "name": "Totcho",
+     "price": "$13.95",
+     "desc": "Tater tots piled high with seasoned ground beef, nacho cheese sauce, tomato, olives and scallions. Served with sour cream and salsa on the side."
+    },
+    {
+     "name": "Turkey Bacon Swiss Grilled Cheese",
+     "price": "$11.95",
+     "desc": "Grilled turkey, bacon and melty swiss cheese on grilled sourdough. Served with chips."
+    },
+    {
+     "name": "Meatloaf Dinner",
+     "price": "$17.95",
+     "desc": "House-made meatloaf served with vegetables, mashed potatoes and gravy."
+    },
+    {
+     "name": "Pizza of the Week · Spicy Italian Steak",
+     "price": "$16.95",
+     "desc": "Hand-stretched pizza dough baked with thinly sliced ribeye, spicy giardiniera, mozzarella & provolone cheese."
+    },
+    {
+     "name": "Dessert · Red Velvet Cake",
+     "price": "$8",
+     "desc": "Individual red velvet cake layered with icing."
+    }
+   ]
+  },
+  {
+   "title": "Shareables",
+   "items": [
+    {
+     "name": "Boneless Wings",
+     "price": "$13.95",
+     "desc": "Your choice of: Hot, Sweet Baby Ray's, Open Pit, Citrus Chipotle, Parmesan Garlic, Bang-Bang, Sweet Chili, Cajun Dry Rub or Lemon Pepper Dry Rub."
+    },
+    {
+     "name": "Traditional Wings",
+     "price": "Market",
+     "desc": "Naked or tossed in your choice of: Hot, Sweet Baby Ray's, Open Pit, Citrus Chipotle, Parmesan Garlic, Bang-Bang, Sweet Chili, Cajun Dry Rub or Lemon Pepper Dry Rub."
+    },
+    {
+     "name": "Spinach Dip",
+     "price": "$13.95",
+     "desc": "House-made spinach dip topped with mozzarella & baked golden brown. Served with your choice of tortilla chips, garlic toast or both."
+    },
+    {
+     "name": "Vivio's Ultimate Nachos",
+     "price": "Half $16.95 · Full $28.95",
+     "desc": "Tortilla chips topped with seasoned ground beef, shredded chicken, nacho cheese, cheddar, jalapeño, tomato, green onion & black olives.",
+     "sig": true
+    },
+    {
+     "name": "Jalapeño Cheese Curds",
+     "price": "$10.95",
+     "desc": "Jalapeño & white cheddar cheese curd cubes with avocado ranch."
+    },
+    {
+     "name": "Pretzel Sticks",
+     "price": "$12.95",
+     "desc": "Soft pretzel sticks served with cheese sauce & Vivio's pub mustard."
+    },
+    {
+     "name": "Potato Skins",
+     "price": "$9.95",
+     "desc": "Potato skins fried until golden brown, then baked with cheddar cheese and bacon and topped with green onion. Served with sour cream."
+    },
+    {
+     "name": "Mozzarella Sticks",
+     "price": "$12.95",
+     "desc": "Fried mozzarella sticks with your choice of ranch or marinara."
+    },
+    {
+     "name": "Fiesta Quesadilla",
+     "price": "$16.95",
+     "desc": "Flour tortilla stuffed with your choice of shredded chicken breast or thinly sliced steak, cheddar, jack cheese, bell peppers & onions. Served with salsa & sour cream."
+    },
+    {
+     "name": "Queso",
+     "price": "$13.95",
+     "desc": "House-made three cheese blend with seasoned ground beef & homemade salsa. Served with tortilla chips."
+    }
+   ]
+  },
+  {
+   "title": "Mussels",
+   "note": "All mussels are served with garlic toast & butter for dipping",
+   "items": [
+    {
+     "name": "Original Steamed",
+     "price": "$14.95",
+     "desc": "Cooked in white wine, butter, celery & garlic."
+    },
+    {
+     "name": "Pub Style",
+     "price": "$16.95",
+     "desc": "Cooked in beer, butter, garlic, celery, red onion & Italian sausage."
+    },
+    {
+     "name": "Spicy Cajun",
+     "price": "$15.95",
+     "desc": "Cooked in white wine, butter, garlic, celery & Cajun seasoning."
+    },
+    {
+     "name": "Jamaican Jerk",
+     "price": "$15.95",
+     "desc": "Cooked in coconut rum, garlic, butter, pineapple juice, celery, green onion & jerk spices."
+    },
+    {
+     "name": "Parmesan",
+     "price": "$16.95",
+     "desc": "Cooked in white wine, cream, butter, garlic, Italian seasoning, celery & parmesan."
+    },
+    {
+     "name": "Bloody Mary",
+     "price": "$15.95",
+     "desc": "Cooked in our famous Bloody Mary, butter, garlic & celery.",
+     "sig": true
+    }
+   ]
+  },
+  {
+   "title": "Pastas & Entrées",
+   "items": [
+    {
+     "name": "Steak Stroganoff",
+     "price": "$17.95",
+     "desc": "Thinly sliced steak with penne pasta & mushrooms tossed in a scratch-made stroganoff sauce. Served with garlic toast."
+    },
+    {
+     "name": "Penne Pasta Bowl",
+     "price": "$13.95",
+     "desc": "Served with garlic toast. Choose your sauce: Marinara, Palomino, Alfredo or Vivio's Mac Sauce. Add fillings $1 each: sautéed onions, mushrooms, green peppers, spinach, tomatoes. Add protein: bacon $3, Italian sausage $4, grilled chicken $4, crispy chicken $4, shrimp $5, meatballs $6."
+    },
+    {
+     "name": "Chicken Tenders",
+     "price": "$14.95",
+     "desc": "Fresh chicken tenders, hand battered & deep fried. Served with fries & choice of sauce."
+    },
+    {
+     "name": "Fish & Chips",
+     "price": "(2) $14.95 · (3) $17.95",
+     "desc": "Hand-battered fish fried until golden brown, with a side of coleslaw, fries & tartar sauce for dipping."
+    }
+   ]
+  },
+  {
+   "title": "Handhelds",
+   "note": "All handhelds come with a side of house chips. Substitute french fries $1 · tater tots, waffle fries, sweet potato tots, cup of soup or vegetables $2",
+   "items": [
+    {
+     "name": "Reuben Grill",
+     "price": "$15.95",
+     "desc": "Grilled rye bread stacked with swiss cheese, thousand island, sliced corned beef & choice of sauerkraut or coleslaw."
+    },
+    {
+     "name": "Chicken Bacon Grinder",
+     "price": "$15.95",
+     "desc": "French bread baked with grilled chicken, bacon & provolone cheese, then topped with lettuce, tomato & avocado ranch."
+    },
+    {
+     "name": "Vivio Torpedo",
+     "price": "$15.95",
+     "desc": "French bread baked with ham, salami, pepperoni & provolone, then topped with lettuce, tomato, onion, red wine vinaigrette & mayo.",
+     "sig": true
+    },
+    {
+     "name": "Turkey Pretzel Stacker",
+     "price": "$15.95",
+     "desc": "Turkey, bacon & swiss baked on a pretzel bun with lettuce, tomato & honey mustard."
+    },
+    {
+     "name": "Buffalo Chicken Sandwich",
+     "price": "$14.95",
+     "desc": "Hand-battered chicken breast tossed in buffalo sauce on a brioche bun with lettuce, tomato & onion. Served with a side of ranch."
+    },
+    {
+     "name": "BLT",
+     "price": "$10.95",
+     "desc": "Bacon, lettuce, tomato & mayo on your choice of white, rye or wheat."
+    },
+    {
+     "name": "Smash Burger",
+     "price": "$14.95",
+     "desc": "Two hand-packed beef patties with your choice of cheese, lettuce, tomato & onion on a brioche bun."
+    },
+    {
+     "name": "Original Philly",
+     "price": "$14.95",
+     "desc": "Thinly sliced steak with beer-braised onions, mushrooms & American cheese."
+    },
+    {
+     "name": "Italian Beef",
+     "price": "$14.95",
+     "desc": "Thinly sliced steak with giardiniera peppers & provolone."
+    },
+    {
+     "name": "The Philly Dipper",
+     "price": "$14.95",
+     "desc": "Thinly sliced steak grilled with beer-braised onions & swiss cheese, served with a side of au jus for dipping."
+    },
+    {
+     "name": "Classic Tacos",
+     "price": "(2) $11.95 · (3) $14.95",
+     "desc": "Seasoned ground beef or shredded chicken with cheddar, pico de gallo & shredded lettuce on flour tortillas."
+    },
+    {
+     "name": "Bang-Bang Shrimp Tacos",
+     "price": "(2) $14.95",
+     "desc": "Fried shrimp tossed in house-made bang-bang sauce with shredded cabbage & pico de gallo on flour tortillas."
+    }
+   ]
+  },
+  {
+   "title": "Pizza",
+   "sub": "Square · Round",
+   "items": [
+    {
+     "name": "Gino's Cheese",
+     "price": "Sq $14.95 · Rd $16.95",
+     "desc": "Classic cheese pizza with provolone, mozzarella & parmesan."
+    },
+    {
+     "name": "Two Gun Louie",
+     "price": "Sq $15.95 · Rd $17.95",
+     "desc": "Classic pizza loaded with pepperoni."
+    },
+    {
+     "name": "The Woodward",
+     "price": "Sq $15.95 · Rd $17.95",
+     "desc": "Topped with pepperoni, bacon, pizza sauce & mozzarella."
+    },
+    {
+     "name": "Shirley V's",
+     "price": "Sq $17.95 · Rd $19.95",
+     "desc": "Green peppers, red onions, mushrooms, black olives & mozzarella."
+    },
+    {
+     "name": "Supreme",
+     "price": "Sq $19.95 · Rd $21.95",
+     "desc": "Pepperoni, ham, green peppers, mushrooms, onions & banana peppers."
+    },
+    {
+     "name": "BBQ Chicken",
+     "price": "Sq $19.95 · Rd $21.95",
+     "desc": "Grilled chicken, bacon, red onion, mozzarella, BBQ sauce & fresh cilantro.",
+     "sig": true
+    },
+    {
+     "name": "Create Your Own · Square, One Topping",
+     "price": "$14.95",
+     "desc": "Toppings: pepperoni, chicken breast, Italian sausage, ham, bacon, red onions, banana peppers, mushrooms, spinach, black olives, jalapeños, pineapple, feta, mozzarella, cheddar, provolone."
+    },
+    {
+     "name": "Each Additional Topping",
+     "price": "$1.50"
+    }
+   ]
+  },
+  {
+   "title": "Salads",
+   "note": "Dressings: Ranch, Italian, Honey Mustard, Caesar, Red Wine Vinaigrette, Thousand Island, Blue Cheese, Oil & Vinegar · Avocado Ranch $0.50 extra",
+   "items": [
+    {
+     "name": "Classic Cobb",
+     "price": "$15.95",
+     "desc": "Romaine lettuce, chopped bacon, tomato, green onions, cheddar cheese, egg & grilled chicken. Served with choice of dressing."
+    },
+    {
+     "name": "Caesar",
+     "price": "$11.95 · w/ Chicken $15.95",
+     "desc": "Romaine lettuce topped with parmesan cheese & croutons, served with Caesar dressing on the side."
+    },
+    {
+     "name": "Vivio's Chopped",
+     "price": "$15.95",
+     "desc": "Shredded romaine, egg, red onion, tomato, feta & crispy pepperoni tossed in red wine vinaigrette.",
+     "sig": true
+    },
+    {
+     "name": "Crispy Chicken Club",
+     "price": "$15.95",
+     "desc": "Crispy chicken strips, shredded cheddar, bacon, tomato & red onion on a bed of romaine. Served with choice of dressing."
+    },
+    {
+     "name": "Antipasto Salad",
+     "price": "Sm $12.95 · Lg $18.95",
+     "desc": "Romaine lettuce topped with salami, ham, mozzarella, black olives, red onion & tomato. Served with Italian dressing on the side."
+    },
+    {
+     "name": "Side Salad",
+     "price": "$8.95",
+     "desc": "Romaine lettuce topped with shredded cheddar, egg, red onion, cucumber, tomato & croutons. Served with choice of dressing."
+    }
+   ]
+  },
+  {
+   "title": "Specialty Cocktails",
+   "sub": "Vivio's seasonal lineup · ask your bartender for prices",
+   "items": [
+    {
+     "name": "Winter Berry Truffle",
+     "price": "",
+     "desc": "Crème de cacao, Chambord and a splash of cream. Berry sweet with a naughty little twist."
+    },
+    {
+     "name": "Old Fashioned of the Month",
+     "price": "",
+     "desc": "Pendleton 10 year, Angostura bitters, simple syrup & a cherry-orange garnish. A timeless classic."
+    },
+    {
+     "name": "White Cosmo",
+     "price": "",
+     "desc": "Tito's, a splash of white cranberry, triple sec and fresh lime. Pretty, festive and oh-so sippable."
+    },
+    {
+     "name": "The Grinch-Tini",
+     "price": "",
+     "desc": "Amplifier gin, a splash of melon, lychee and St-Germain. One sip and even the Grinch may grow a heart."
+    },
+    {
+     "name": "Sugar Cookie Martini",
+     "price": "",
+     "desc": "Vanilla vodka, amaretto, Baileys and a splash of cream. Like Santa's favorite cookie with a little kick."
+    },
+    {
+     "name": "Caramel Espresso Martini",
+     "price": "",
+     "desc": "Rich caramel vodka and espresso with a creamy vanilla finish. Dessert with a little attitude."
+    },
+    {
+     "name": "Jack Frost",
+     "price": "",
+     "desc": "Malibu, blue curaçao, pineapple juice, coconut syrup and a splash of cream. Frosty, fabulous and a little dangerous."
+    },
+    {
+     "name": "Holly Jolly Pama-Rita",
+     "price": "",
+     "desc": "Rosé tequila, triple sec, Pama, sour, soda and cranberry. Mingle and sip away."
+    },
+    {
+     "name": "Dirty Santa",
+     "price": "",
+     "desc": "Malibu, Diet Coke, lime and cream. Forget the milk and cookies, Santa wants a cocktail."
+    },
+    {
+     "name": "Bloody Mary",
+     "price": "",
+     "desc": "Vivio's famous Bloody Mary. $1 off all Bloody Marys on Sundays.",
+     "sig": true
+    }
+   ]
+  }
+ ]
+}
